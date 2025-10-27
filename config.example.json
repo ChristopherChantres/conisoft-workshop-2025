@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "news-api": {
+      "command": "python",
+      "args": ["/absolute/path/to/news.py"],
+      "env": {
+        "NEWS_API_KEY": "your-newsapi-key-here"
+      }
+    }
+  }
+}
+
